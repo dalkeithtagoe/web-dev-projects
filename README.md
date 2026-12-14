@@ -9,15 +9,6 @@ I enjoy developing web applications, exploring software development technologies
 
 ---
 
-## 📬 Connect With Me
-
-- **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
-- **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
-- **Location:** Accra, Ghana
-- **Telephone:** +233208413823
-
----
-
 ## 🛠️ Technical Skills
 
 **Web Development**
@@ -77,4 +68,15 @@ A website concept designed to improve how students report and locate lost belong
 - Full-stack application development.
 
 ---
+
+---
 ## Feel free to checkout each individual project in this repository in detail.
+---
+
+## 📬 Connect With Me
+
+- **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
+- **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
+- **Location:** Accra, Ghana
+- **Telephone:** +233208413823
+---
