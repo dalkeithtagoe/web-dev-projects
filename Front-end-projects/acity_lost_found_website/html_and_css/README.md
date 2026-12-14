@@ -2,10 +2,7 @@
 
 A multi-page website concept for Academic City University that helps students report and find lost belongings on campus.
 
-**Built with:** HTML5, CSS3
-
-<!-- Add a screenshot: ![Home page](screenshots/home.png) -->
-<!-- Add your live link: [Live demo](https://your-link-here) -->
+**Built with:** HTML, CSS
 
 ---
 
