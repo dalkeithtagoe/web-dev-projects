@@ -1,0 +1,80 @@
+# Web-development-Portfolio
+# Hi, I'm Dalkeith Sean Tagoe 👋
+
+### Computer Science Student | Aspiring Full-Stack Developer
+
+I'm a third-year Computer Science student at **Academic City University, Ghana**, passionate about building useful, user-focused digital solutions.
+
+I enjoy developing web applications, exploring software development technologies and using programming to solve real-world problems. I'm continuously improving my skills through hands-on projects and practical learning.
+
+---
+
+## 📬 Connect With Me
+
+- **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
+- **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
+- **Location:** Accra, Ghana
+- **Telephone:** +233208413823
+
+---
+
+## 🛠️ Technical Skills
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Programming Languages**
+- Python
+- C
+- C++
+- Java
+
+**Tools**
+- Git
+- GitHub
+- Microsoft Office tools
+
+---
+## 🚀 My Projects
+
+### 1. Rock Paper Scissors Web App
+An interactive browser-based game built using HTML, CSS and JavaScript.
+
+- Implemented win, loss and draw detection.
+- Added live score updates after each round.
+- Included a reset function to restart the game.
+
+### 2. YouTube Clone
+A front-end recreation of a YouTube-style video browsing interface using HTML and CSS.
+
+- Designed a video browsing layout.
+- Implemented navigation and sidebar elements.
+- Structured video thumbnails and content details.
+
+### 3. Tagoe's Little Pizza Shop
+A static multi-page website for a fictional pizza business.
+
+- Created menu and contact pages.
+- Presented business information and operating hours.
+- Designed consistent layouts and styling using HTML and CSS.
+
+### 4. Academic City Campus Lost & Found Platform
+A website concept designed to improve how students report and locate lost belongings on campus.
+
+- Created pages for reporting lost and found items.
+- Designed item browsing and messaging interfaces.
+- Included collection point information and clear navigation.
+
+---
+
+## 🌱 Currently Learning
+
+- JavaScript and modern web development.
+- Backend development with Node.js and Express.
+- Database management and integration.
+- Full-stack application development.
+
+---
+## Feel free to checkout each individual project in this repository in detail.
