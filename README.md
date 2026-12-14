@@ -7,8 +7,6 @@ I'm a third-year Computer Science student at **Academic City University, Ghana**
 
 I enjoy developing web applications, exploring software development technologies and using programming to solve real-world problems. I'm continuously improving my skills through hands-on projects and practical learning.
 
----
-
 ## 🛠️ Technical Skills
 
 **Web Development**
@@ -26,8 +24,7 @@ I enjoy developing web applications, exploring software development technologies
 - Git
 - GitHub
 - Microsoft Office tools
-
----
+- 
 ## 🚀 My Projects
 
 ### 1. Rock Paper Scissors Web App
@@ -58,8 +55,6 @@ A website concept designed to improve how students report and locate lost belong
 - Designed item browsing and messaging interfaces.
 - Included collection point information and clear navigation.
 
----
-
 ## 🌱 Currently Learning
 
 - JavaScript and modern web development.
@@ -67,11 +62,7 @@ A website concept designed to improve how students report and locate lost belong
 - Database management and integration.
 - Full-stack application development.
 
----
-
----
 ## Feel free to checkout each individual project in this repository in detail.
----
 
 ## 📬 Connect With Me
 
@@ -79,4 +70,3 @@ A website concept designed to improve how students report and locate lost belong
 - **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
 - **Location:** Accra, Ghana
 - **Telephone:** +233208413823
----
