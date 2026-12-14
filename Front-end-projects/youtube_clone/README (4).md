@@ -2,10 +2,8 @@
 
 A front-end recreation of a YouTube-style video browsing page. The project focuses on building a realistic, responsive interface using only HTML and CSS.
 
-**Built with:** HTML5, CSS3
+**Built with:** HTML, CSS
 
-<!-- Add a screenshot: ![Home page](screenshots/home.png) -->
-<!-- Add your live link: [Live demo](https://your-link-here) -->
 
 ---
 
