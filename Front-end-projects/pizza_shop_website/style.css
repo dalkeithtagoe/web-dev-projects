@@ -1,0 +1,578 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #C62828;
+    --dark: #5F1212;
+    --light-red: #FFCDD2;
+    --yellow: #FBC02D;
+    --light-yellow: #FFF8E1;
+    --green: #2E7D32;
+    --text: #332323;
+    --muted: #6B6262;
+    --border: #E8DADA;
+    --shadow: 0 4px 15px rgba(95,18,18,0.08);
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+    background: var(--light-yellow);
+}
+
+body {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 2rem;
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    color: var(--dark);
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+}
+
+h1 { 
+    font-size: 3.8rem;
+ }
+h2 { 
+    font-size: 3rem; 
+}
+h3 {
+     font-size: 2.3rem; 
+    }
+h4 { 
+    font-size: 1.9rem; 
+}
+
+p {
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--yellow);
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+figure {
+    margin: 2rem auto;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+#about_me figure img {
+    width: 290px;
+    height: 360px;
+    border-radius: 20%;
+}
+
+.menu-card img {
+    height: 210px;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.container, .main-container, .general-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    width: fit-content;
+    max-width: 100%;
+    margin: 2rem auto 3.5rem;
+    padding: 1.5rem 2rem;
+    background: linear-gradient(135deg, #FFF0F0, var(--light-red));
+    border-bottom: 4px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.nav-menu h1, .shop-name {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0 1rem 0 0;
+    white-space: nowrap;
+}
+
+.nav-menu nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.nav-menu a {
+    padding: 0.8rem 1.3rem;
+    background: var(--dark);
+    color: white;
+    border-radius: 25px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-menu a:hover {
+    background: var(--yellow);
+    color: var(--dark);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 1.7rem;
+    background: var(--primary);
+    color: white;
+    border: 2px solid var(--primary);
+    border-radius: 30px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.btn:hover {
+    background: var(--yellow);
+    color: var(--dark);
+}
+
+.btn-reset:hover{
+    color:var(--light-yellow);
+    background:var(--dark);
+}
+
+.Home-page, .Introductory-page, .working-hours,
+#about_me, #Location, .notice, #contact_form {
+    padding: 3rem;
+    margin-bottom: 3rem;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.Home-page h2, .working-hours h2, #about_me h1,
+#Location h3, .notice h2, #contact_form h1 {
+    color: var(--primary);
+}
+
+#contact_form > address {
+    font-size: 2.4rem;
+    font-weight: 700;
+    font-style: normal;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.our-mission, .our-services {
+    padding: 2rem;
+    margin-top: 2rem;
+    background: var(--light-yellow);
+    border-left: 5px solid var(--yellow);
+    border-radius: 8px;
+}
+
+.our-mission h3, .our-services h3 {
+    color: var(--primary);
+}
+
+.our-mission p, .our-services p {
+    margin-bottom: 0;
+}
+
+#Location address ol {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+#Location address li, .notice li, #about_me ol li {
+    padding: 1.3rem;
+    background: var(--light-yellow);
+    border-left: 4px solid var(--yellow);
+    border-radius: 8px;
+}
+
+#Location address a {
+    color: var(--dark);
+    font-weight: 700;
+}
+
+#menu {
+    padding: 3rem 1rem;
+    margin: 3rem auto;
+}
+
+#menu h2, #menu h3 {
+    color: var(--primary);
+}
+
+.menu-intro {
+    margin-bottom: 2.5rem;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+    text-align: left;
+}
+
+.menu-card {
+    min-width: 0;
+    padding: 2.5rem;
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 5px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.menu-card h3 {
+    margin-bottom: 1rem;
+}
+
+.menu-card > p {
+    margin-bottom: 2rem;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    background: var(--light-yellow);
+    border-left: 4px solid var(--yellow);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.menu-list strong {
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.special-item {
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    background: var(--light-yellow);
+    border-left: 4px solid var(--yellow);
+    border-radius: 8px;
+}
+
+.special-item h4 {
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.special-item p {
+    margin-bottom: 0;
+}
+
+.working-hours details {
+    max-width: 700px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background: var(--light-yellow);
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+details p {
+    margin-top: 1rem;
+}
+
+table {
+    width: 100%;
+    max-width: 750px;
+    margin: 2.5rem auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+th, td {
+    padding: 1.3rem;
+    text-align: center;
+    border: 1px solid var(--border);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: var(--light-yellow);
+}
+
+.notice ol, #about_me ol {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.notice p {
+    padding: 1.5rem;
+    background: var(--light-yellow);
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background: white;
+    border-top: 5px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.form-fieldset {
+    min-width: 0;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    background: var(--light-yellow);
+    border: 1px solid var(--light-red);
+    border-radius: 8px;
+}
+
+.form-fieldset legend {
+    padding: 0 1rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.form-fieldset label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 1.2rem;
+    margin: 0.7rem 0 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.form-input:focus {
+    outline: 2px solid var(--primary);
+}
+
+textarea.form-input {
+    min-height: 160px;
+    resize: vertical;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--primary);
+    margin-right: 0.8rem;
+}
+
+.btn-submit, .btn-reset {
+    padding: 1.2rem 2rem;
+    margin: 0.5rem;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-reset {
+    background: var(--yellow);
+    color: var(--dark);
+}
+
+.btn-submit:hover {
+    background: var(--dark);
+}
+
+footer {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+    margin-top: 4rem;
+    padding: 2.5rem 2rem 1.5rem;
+    background: linear-gradient(135deg, var(--primary), #8E1B1B);
+    border-top: 5px solid var(--yellow);
+    text-align: center;
+    color: white;
+}
+
+footer h3 {
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+footer p {
+    color: var(--light-yellow);
+    font-size: 1.5rem;
+}
+
+footer a {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    margin: 0.5rem 0 1.5rem;
+    background: var(--yellow);
+    color: var(--dark);
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+footer a:hover {
+    background: white;
+    color: var(--primary);
+}
+
+footer p:last-child {
+    padding-top: 1rem;
+    margin-bottom: 0;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .nav-menu {
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        width: 95%;
+    }
+
+    h1 {
+         font-size: 3rem; 
+        }
+    h2 { 
+        font-size: 2.5rem; 
+    }
+    h3 { 
+        font-size: 2rem;
+     }
+
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu-grid, #Location address ol {
+        grid-template-columns: 1fr;
+    }
+
+    .Home-page, .Introductory-page, .working-hours,
+    #about_me, #Location, .notice, #contact_form {
+        padding: 2rem 1.5rem;
+    }
+
+    .menu-card, .form-fieldset {
+        padding: 1.5rem;
+    }
+
+    .form-container {
+        padding: 1.5rem;
+    }
+
+    .btn-submit, .btn-reset {
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+
+    figure img {
+        height: 220px;
+    }
+
+    .menu-card img {
+        height: 190px;
+    }
+
+    table th, table td {
+        padding: 0.8rem;
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        width: 96%;
+    }
+
+    .menu-card {
+        padding: 1.5rem;
+    }
+
+    #about_me figure img {
+        width: 220px;
+        height: 220px;
+    }
+}
