@@ -32,10 +32,10 @@ This project does not use JavaScript. It is purely a layout and styling exercise
 
 ## Design approach
 
-- **Layout:** the page is split into a header, a sidebar and a main content area, using CSS layout tools such as Flexbox and Grid.
-- **Thumbnails:** video cards are laid out in a grid that adjusts to the available space.
-- **Consistency:** shared colours, fonts and spacing keep the page looking coherent.
-- **Responsiveness:** the layout adapts to different screen sizes.
+- **Layout:** The page is split into a header, a sidebar and a main content area, using CSS layout tools such as Flexbox and Grid.
+- **Thumbnails:** Video cards are laid out in a grid that adjusts to the available space.
+- **Consistency:** Shared colours, fonts and spacing keep the page looking coherent.
+- **Responsiveness:** The layout adapts to different screen sizes.
 
 ---
 
