@@ -17,11 +17,11 @@ Lost items on campus are hard to track. Students often don't know where to repor
 
 ## What it includes
 
-- **Lost and found items:** a page presenting items that have been reported.
-- **Reporting information:** a page explaining how to report a lost or found item.
-- **Messages:** an interface for contacting the person or office handling an item.
-- **Collection points:** a page showing where items can be collected on campus.
-- **Navigation:** a clear menu so users can move between pages easily.
+- **Lost and found items:** A page presenting items that have been reported.
+- **Reporting information:** A page explaining how to report a lost or found item.
+- **Messages:** An interface for contacting the person or office handling an item.
+- **Collection points:** A page showing where items can be collected on campus.
+- **Navigation:** A clear menu so users can move between pages easily.
 
 ---
 
@@ -38,10 +38,10 @@ This project does not use JavaScript yet. It is a front-end design of how the pl
 
 ## Design approach
 
-- **Clear navigation:** the same menu appears on every page, so users never get lost.
-- **Accessible layouts:** readable text, clear headings and a simple structure that works for all students.
-- **Audience-focused:** built around what a student needs: report, search, message, collect.
-- **Consistent styling:** shared colours, fonts and spacing across every page.
+- **Clear navigation:** The same menu appears on every page, so users never get lost.
+- **Accessible layouts:** Readable text, clear headings and a simple structure that works for all students.
+- **Audience-focused:** Built around what a student needs: report, search, message, collect.
+- **Consistent styling:** Shared colours, fonts and spacing across every page.
 
 ---
 
