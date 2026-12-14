@@ -4,8 +4,6 @@ An interactive browser game where the player competes against the computer. The 
 
 **Built with:** HTML, CSS, JavaScript
 
-<!-- Add a screenshot: ![Game screen](screenshots/game.png) -->
-<!-- Add your live link: [Play it here](https://your-link-here) -->
 
 ---
 
