@@ -25,7 +25,7 @@ I enjoy developing web applications, exploring software development technologies
 - Git
 - GitHub
 - Microsoft Office tools
-- 
+  
 ## 🚀 My Projects
 
 ### 1. Rock Paper Scissors Web App
