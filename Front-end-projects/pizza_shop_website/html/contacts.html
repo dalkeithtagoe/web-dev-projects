@@ -1,1 +1,143 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Form</title>
+    <meta charset="UTF-8">
+    <meta name="owner" content="Dalkeith Tagoe">
+    <meta name="description" content="Contact us">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/contact us.png" type="image/x-icon">
+</head>
+<section class="general-container">
+<body>
+
+<header>
+
+    <nav class="nav-menu">
+        <h1>Tagoe's Little Pizza Shop</h1>
+        <a href="index.html"class="btn">Home Page</a>
+        <a href="hours.html" class="btn">Our Working Hours</a>
+        <a href="#about_me" class="btn">About the Author</a>
+        <a href="#contact_form" class="btn">Contact Form</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section id="about_me">
+        <h1>About Me</h1>
+
+        <figure>
+            <img src="img/the_author.jpg" alt="The author" loading="lazy">
+            <figcaption><address>The Author</address></figcaption>
+        </figure>
+
+        <p>
+            <address>
+                Hi, my name is Dalkeith Tagoe, the owner of Tagoe Little Pizza Shop.
+                I graduated from London Culinary School with a dream to prepare fine dining cuisine for all Ghanaians —
+                and this little pizza shop was born.
+            </address>
+        </p>
+
+        <address>Please contact me personally at:</address>
+
+        <ol>
+            <li><a href="tel:0208413823">0208413823</a></li>
+            <li><a href="tel:0508740363">0508740363</a></li>
+            <li><a href="tel:0574979145">0574979145</a></li>
+        </ol>
+    </section>
+
+
+    <section id="contact_form">
+        <address id="form-name">Contact Form</address>
+
+        <p>We would like to hear from you</p>
+        <p>Please fill in the form below</p>
+
+        <form action="https://httpbin.org/get" method="get" class="form-container">
+
+            <fieldset class="form-fieldset">
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="Full_Name">Full Name</label>
+                    <input class="form-input" name="Full_Name" type="text" id="Full_Name" required placeholder="Dalkeith Tagoe">
+                </p>
+
+                <p>
+                    <label for="Email_address">Email Address</label>
+                    <input class="form-input" name="Email" type="email" id="Email_address" required placeholder="Your email address">
+                </p>
+
+                <p>
+                    <label for="Telephone_number">Telephone Number</label>
+                    <input class="form-input" name="Telephone" type="tel" id="Telephone_number"
+                           required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                           placeholder="555-555-5555">
+                </p>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+                <legend>Message Area</legend>
+                <label for="message">Message</label><br>
+                <textarea class="form-input" name="message" id="message" rows="12" cols="40" required placeholder="Type your message here"></textarea>
+            </fieldset>
+
+
+            <fieldset class="form-fieldset">
+                <legend>Favourite Pizza</legend>
+
+                <p>
+                    <input type="checkbox" name="Pizza" id="Pepperoni_pizza">
+                    <label for="Pepperoni_pizza">Pepperoni Pizza</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="Pizza" id="Hawaiian_pizza">
+                    <label for="Hawaiian_pizza">Hawaiian Pizza</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="Pizza" id="Vegetarian_pizza">
+                    <label for="Vegetarian_pizza">Vegetarian Pizza</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="Pizza" id="Cheese_only_pizza">
+                    <label for="Cheese_only_pizza">Cheese Only Pizza</label>
+                </p>
+            </fieldset>
+
+            <button class="btn-submit" type="submit">Submit Form</button>
+            <button class="btn-reset" type="reset">Reset Form</button>
+
+        </form>
+    </section>
+
+</main>
+
+<hr>
+
+<footer>
+<div class="footer-content">
+        <h3>Tagoe's Little Pizza Shop</h3>
+        <p>Freshly baked happiness, served with love!</p>
+        <a href="index.html">Explore Our Menu</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 Tagoe's Little Pizza Shop. All Rights Reserved.
+    </p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
