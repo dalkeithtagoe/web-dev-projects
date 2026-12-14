@@ -2,7 +2,7 @@
 
 # Hi, I'm Dalkeith Sean Tagoe 👋
 
-### Computer Science Student | Aspiring Full-Stack Developer
+### Aspiring Full-Stack Developer
 
 I'm a third-year Computer Science student at **Academic City University, Ghana**, passionate about building useful, user-focused digital solutions.
 
