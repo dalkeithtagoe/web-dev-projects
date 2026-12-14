@@ -70,4 +70,5 @@ A website concept designed to improve how students report and locate lost belong
 
 - **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
 - **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
+- **Telephone:** +233208413823
 - **Location:** Spintex, Accra, Ghana
