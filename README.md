@@ -69,5 +69,5 @@ A website concept designed to improve how students report and locate lost belong
 
 - **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
 - **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
-- **Location:** Accra, Ghana
+- **Location:** Manet Crescent, Accra, Ghana
 - **Telephone:** +233208413823
