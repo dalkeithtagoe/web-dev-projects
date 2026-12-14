@@ -2,10 +2,7 @@
 
 A responsive three-page website for a pizza shop in Accra. Customers can browse the menu, find a branch, check opening hours, contact the shop, and place an order online.
 
-**Built with:** HTML5, CSS3, JavaScript (ES6)
-
-<!-- Add a screenshot: ![Home page](screenshots/home.png) -->
-<!-- Add your live link: [Live demo](https://your-link-here) -->
+**Built with:** HTML, CSS, JavaScript 
 
 ---
 
