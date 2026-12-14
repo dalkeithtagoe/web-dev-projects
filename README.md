@@ -11,9 +11,10 @@ I enjoy developing web applications, exploring software development technologies
 ## 🛠️ Technical Skills
 
 **Web Development**
-- HTML5
-- CSS3
-- JavaScript
+- HTML
+- CSS
+- JavaScript (DOM manipulation, event handling, form validation)
+- Responsive design (Flexbox, Grid, media queries)
 
 **Programming Languages**
 - Python
@@ -24,30 +25,31 @@ I enjoy developing web applications, exploring software development technologies
 **Tools**
 - Git
 - GitHub
-- Microsoft Office tools
-  
+- VS Code
+
 ## 🚀 My Projects
 
-### 1. Rock Paper Scissors Web App
+### 1. Tagoe's Little Pizza Shop 
+A responsive multi-page pizza shop website with an online ordering system, built with HTML, CSS and JavaScript.
+
+- **HTML:** Structured the home, working hours and contact pages, including the menu, hours table and forms.
+- **CSS:** Styled a consistent theme with Flexbox, Grid and media queries so the site adapts to phones and desktops.
+- **JavaScript:** Built a mobile hamburger menu and an ordering system where customers choose pizzas, sizes, sides and drinks, see a live total, and send their order to the shop through WhatsApp.
+- Added form validation and pickup or delivery options.
+
+### 2. Rock Paper Scissors Web App
 An interactive browser-based game built using HTML, CSS and JavaScript.
 
 - Implemented win, loss and draw detection.
-- Added live score updates after each round.
-- Included a reset function to restart the game.
+- Added live score updates after each round using DOM manipulation and event handling.
+- Saved scores between sessions with Local Storage, and included a reset function.
 
-### 2. YouTube Clone
+### 3. YouTube Clone
 A front-end recreation of a YouTube-style video browsing interface using HTML and CSS.
 
 - Designed a video browsing layout.
 - Implemented navigation and sidebar elements.
 - Structured video thumbnails and content details.
-
-### 3. Tagoe's Little Pizza Shop
-A static multi-page website for a fictional pizza business.
-
-- Created menu and contact pages.
-- Presented business information and operating hours.
-- Designed consistent layouts and styling using HTML and CSS.
 
 ### 4. Academic City Campus Lost & Found Platform
 A website concept designed to improve how students report and locate lost belongings on campus.
@@ -58,16 +60,14 @@ A website concept designed to improve how students report and locate lost belong
 
 ## 🌱 Currently Learning
 
-- JavaScript and modern web development.
 - Backend development with Node.js and Express.
 - Database management and integration.
 - Full-stack application development.
 
-## Feel free to checkout each individual project in this repository in detail.
+## Feel free to check out each individual project in this repository in detail.
 
 ## 📬 Connect With Me
 
 - **Email:** [tagoedalkeith9@gmail.com](mailto:tagoedalkeith9@gmail.com)
 - **LinkedIn:** [Dalkeith Tagoe](https://linkedin.com/in/dalkeith-tagoe-bb384a299)
-- **Location:** Manet Crescent, Accra, Ghana
-- **Telephone:** +233208413823
+- **Location:** Spintex, Accra, Ghana
