@@ -4,9 +4,6 @@ An interactive browser game where the player competes against the computer. The 
 
 **Built with:** HTML5, CSS3, JavaScript (ES6)
 
-<!-- Add a screenshot: ![Game screen](screenshots/game.png) -->
-<!-- Add your live link: [Play it here](https://your-link-here) -->
-
 ---
 
 ## What it does
@@ -31,11 +28,11 @@ An interactive browser game where the player competes against the computer. The 
 
 ## How it works
 
-1. **Event handling:** each choice button has an event listener. Clicking it starts a round.
+1. **Event handling:** Each choice button has an event listener. Clicking it starts a round.
 2. **Game logic:** JavaScript compares the player's choice with the computer's choice, using conditional statements to decide whether the round is a win, loss or draw.
-3. **DOM manipulation:** the result message and the scoreboard are updated on the page straight after each round.
-4. **Local Storage:** the scores are saved with the browser's `localStorage`, and loaded again when the page opens.
-5. **Reset:** the reset function sets the scores back to zero and updates both the page and the saved data.
+3. **DOM manipulation:** The result message and the scoreboard are updated on the page straight after each round.
+4. **Local Storage:** The scores are saved with the browser's `localStorage`, and loaded again when the page opens.
+5. **Reset:** The reset function sets the scores back to zero and updates both the page and the saved data.
 
 ---
 
