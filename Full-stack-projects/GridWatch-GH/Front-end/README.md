@@ -8,7 +8,7 @@ GridWatch GH is a community website for tracking power outages ("dumsor"), volta
 - Filter and bookmark safety & energy-saving tips and read official advisories (`reports.html`)
 - Access a role-restricted admin panel for metrics, report moderation, and advisories (`admin.html`)
 
-## Live Links & Repositories
+## Deployed Links
 - **Website (GitHub Pages):** `https://dalkeithtagoe.github.io/gridwatch-gh-frontend`
 - **API Server (Render):** `https://gridwatch-gh-backend-fyly.onrender.com/api`
 - **Server Health Check:** `https://gridwatch-gh-backend-fyly.onrender.com/api/health`
