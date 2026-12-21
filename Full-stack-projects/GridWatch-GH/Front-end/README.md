@@ -11,7 +11,7 @@ GridWatch GH is a community website for tracking power outages ("dumsor"), volta
 ## Live Links & Repositories
 - **Website (GitHub Pages):** `https://dalkeithtagoe.github.io/gridwatch-gh-frontend`
 - **API Server (Render):** `https://gridwatch-gh-backend-fyly.onrender.com/api`
-- **Frontend Code (GitHub):** `https://github.com/dalkeithtagoe/gridwatch-gh-frontend.git`
+- **Server Health Check:** `https://gridwatch-gh-backend-fyly.onrender.com/api/health`
 
 ## Test Login Details
 - **Admin Login:** Username: `admin@gridwatch.gh` | Password: `admin123`
