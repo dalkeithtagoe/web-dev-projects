@@ -30,8 +30,8 @@ I enjoy developing web applications, exploring software development technologies
 ## 🚀 My Projects
 
 ### 1. GridWatch GH
--A full-stack community web application built for Ghana where residents report, confirm, and track power outages, check official or community advisories, and bookmark preparedness tips.
-- **Architecture:** Decoupled client-server REST architecture separating a static frontend (HTML5, CSS3 Grid/Flexbox, vanilla ES6+ JavaScript) from a Node.js/Express JSON API hosted on Render.
+A full-stack community web application built for Ghana where residents report, confirm, and track power outages, check official or community advisories, and bookmark preparedness tips.
+- **Architecture:** Decoupled client-server REST architecture separating a static frontend (HTML, CSS Grid/Flexbox, JavaScript) from a Node.js/Express JSON API hosted on Render.
 - **Features:** Role-based access control (user vs. admin), standardized Ghanaian neighbourhood selection with manual fallback, heuristic outage-duration and backup-runtime estimates, optimistic bookmark toggles (localStorage + API sync), and a 10-second auto-refreshing live feed.
 - **Moderation & Safety:** Admin console for report verification/deletion and advisory CRUD, defensive HTML escaping, sessionStorage logout banners, and demo account fallbacks.
 
