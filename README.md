@@ -29,7 +29,13 @@ I enjoy developing web applications, exploring software development technologies
 
 ## 🚀 My Projects
 
-### 1. Tagoe's Little Pizza Shop 
+### 1. GridWatch GH
+-A full-stack community web application built for Ghana where residents report, confirm, and track power outages, check official or community advisories, and bookmark preparedness tips.
+- **Architecture:** Decoupled client-server REST architecture separating a static frontend (HTML5, CSS3 Grid/Flexbox, vanilla ES6+ JavaScript) from a Node.js/Express JSON API hosted on Render.
+- **Features:** Role-based access control (user vs. admin), standardized Ghanaian neighbourhood selection with manual fallback, heuristic outage-duration and backup-runtime estimates, optimistic bookmark toggles (localStorage + API sync), and a 10-second auto-refreshing live feed.
+- **Moderation & Safety:** Admin console for report verification/deletion and advisory CRUD, defensive HTML escaping, sessionStorage logout banners, and demo account fallbacks.
+
+### 2. Tagoe's Little Pizza Shop 
 A responsive multi-page pizza shop website with an online ordering system, built with HTML, CSS and JavaScript.
 
 - **HTML:** Structured the home, working hours and contact pages, including the menu, hours table and forms.
@@ -37,26 +43,26 @@ A responsive multi-page pizza shop website with an online ordering system, built
 - **JavaScript:** Built a mobile hamburger menu and an ordering system where customers choose pizzas, sizes, sides and drinks, see a live total, and send their order to the shop through WhatsApp.
 - Added form validation and pickup or delivery options.
 
-### 2. Rock Paper Scissors Web App
+ ### 3. Academic City Campus Lost & Found Platform
+A website concept designed to improve how students report and locate lost belongings on campus.
+
+- Created pages for reporting lost and found items.
+- Designed item browsing and messaging interfaces.
+- Included collection point information and clear navigation.
+
+### 4. Rock Paper Scissors Web App
 An interactive browser-based game built using HTML, CSS and JavaScript.
 
 - Implemented win, loss and draw detection.
 - Added live score updates after each round using DOM manipulation and event handling.
 - Saved scores between sessions with Local Storage, and included a reset function.
 
-### 3. YouTube Clone
+### 5. YouTube Clone
 A front-end recreation of a YouTube-style video browsing interface using HTML and CSS.
 
 - Designed a video browsing layout.
 - Implemented navigation and sidebar elements.
 - Structured video thumbnails and content details.
-
-### 4. Academic City Campus Lost & Found Platform
-A website concept designed to improve how students report and locate lost belongings on campus.
-
-- Created pages for reporting lost and found items.
-- Designed item browsing and messaging interfaces.
-- Included collection point information and clear navigation.
 
 ## 🌱 Currently Learning
 
