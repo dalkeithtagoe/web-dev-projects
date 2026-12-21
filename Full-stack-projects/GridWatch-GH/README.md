@@ -20,7 +20,7 @@ Electricity disruptions affect daily routines, work, and backup power planning. 
 
 The app uses a **client-server architecture**—two separate layers that talk over the web using JSON:
 
-- **Frontend (`gridwatch-gh-frontend`):** What people see and click (`index.html`, `auth.html`, `dashboard.html`, `reports.html`, `admin.html`, `style.css`, `main.js`). Built with HTML, CSS, and vanilla JavaScript with no heavy build step, it handles responsive layouts, Ghanaian area selection (with a manual **Other** box), live feed refreshes every 10 seconds, and local caching.
+- **Frontend (`gridwatch-gh-frontend`):** What people see and click (`index.html`, `auth.html`, `dashboard.html`, `reports.html`, `admin.html`, `style.css`, `main.js`). Built with HTML, CSS, and vanilla JavaScript with no heavy build step, it handles responsive layouts, Ghanaian area selection, publishing and editing advisories, account creation, live feed alerts of occurrences around the block, refreshes every 10 seconds, and local caching.
 - **Backend (`gridwatch-gh-backend`):** The server-side REST API (Node.js/Express, typically hosted on Render) that acts as the shared source of truth for user accounts, reports, confirmations, advisories, bookmarks, and admin metrics.
 
 ### End-to-End Flow
