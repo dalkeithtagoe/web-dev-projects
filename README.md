@@ -10,22 +10,30 @@ I enjoy developing web applications, exploring software development technologies
 
 ## 🛠️ Technical Skills
 
-**Web Development**
+**Frontend**
 - HTML
 - CSS
-- JavaScript (DOM manipulation, event handling, form validation)
-- Responsive design (Flexbox, Grid, media queries)
+- JavaScript
+  
+**Backend & APIs**
+- Node.js
+- Express
+- REST APi
+  
+**Databases**
+- PostgreSQL
 
 **Programming Languages**
 - Python
-- C
 - C++
+- C
 - Java
 
 **Tools**
 - Git
 - GitHub
 - VS Code
+- Render
 
 ## 🚀 My Projects
 
