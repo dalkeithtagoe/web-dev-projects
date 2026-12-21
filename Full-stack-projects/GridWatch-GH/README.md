@@ -46,7 +46,7 @@ The app uses a **client-server architecture**—two separate layers that talk ov
 
 | Area | Endpoints | Purpose |
 | :--- | :--- | :--- |
-| **Auth & Profile** | `POST /api/register`, `POST /api/login`, `POST /api/reset-password`, `PUT /api/profile`, `PUT /api/password` | Accounts, sign-in, recovery, and profile updates |
+| **Authentication & Profile** | `POST /api/register`, `POST /api/login`, `POST /api/reset-password`, `PUT /api/profile`, `PUT /api/password` | Accounts, sign-in, recovery, and profile updates |
 | **Reports** | `GET /api/reports`, `POST /api/reports`, `POST /api/reports/:id/confirm`, `PATCH /api/reports/:id/verify`, `DELETE /api/reports/:id` | Reporting, filtering, confirmations, and moderation |
 | **Advisories** | `GET /api/advisories`, `POST /api/advisories`, `DELETE /api/advisories/:id` | Official and community notices |
 | **Bookmarks & Stats** | `GET /api/bookmarks`, `POST /api/bookmarks/toggle`, `GET /api/stats` | Saved tips and admin totals |
