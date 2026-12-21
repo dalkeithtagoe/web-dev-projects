@@ -28,5 +28,5 @@ Password: `password123`
 
 ## How to Run on Your Computer
 1. Download or clone the frontend code and open the folder.
-2. In `main.js`, make sure `API` points to your backend (`http://localhost:3000/api` for local testing, or my Render link for live hosting).
+2. In `main.js`, make sure `API` points to your backend (`http://localhost:3000/api`) for local testing, or my Render link for live hosting).
 3. Open `index.html` using a local web server extension (like Live Server in VS Code).
