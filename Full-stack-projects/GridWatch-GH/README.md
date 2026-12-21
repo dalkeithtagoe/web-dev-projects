@@ -10,7 +10,7 @@ In basic terms, it turns everyday power updates into a shared local map and dash
 
 Electricity disruptions affect daily routines, work, and backup power planning. GridWatch GH solves three practical problems:
 
-- **Faster local visibility:** Residents can post `Outage`, `Low Voltage`, or `Restored` reports and tap **Confirm** so neighbours know an issue is real, not a single-house trip.
+- **Faster local visibility:** Residents can post `Outage`, `Low Voltage`, or `Restored` reports and tap **Confirm** so neighbours know an issue is real without a single-house trip.
 - **Actionable context:** The dashboard combines area counts, simple duration estimates parsed from report notes, and backup runtime ranges (`Solar`, `Inverter`, `Power Bank`, `None`).
 - **Trusted communication:** Moderators can verify reports, remove bad entries, and publish clear advisories without mixing them into casual feeds.
 
