@@ -1,37 +1,67 @@
 # GridWatch GH
 
-GridWatch GH is a community website for sharing electricity updates, checking local power reports and reading simple electricity safety tips.
+**GridWatch GH** is a full-stack community web app built for Ghana where residents can report, confirm, and track power outages, check official or community advisories, and bookmark preparedness tips.
 
-## Main pages
+In basic terms, it turns everyday power updates into a shared local map and dashboard. From a hiring perspective, it shows end-to-end full-stack delivery: a responsive static frontend paired with a REST API backend, role-based workflows, real-time feed updates, and practical UX fallbacks.
 
-- `index.html` – homepage and links to the other pages.
-- `auth.html` – registration and login forms.
-- `dashboard.html` – shows and updates the signed-in demo user's profile.
-- `reports.html` – lets visitors submit, search, filter and confirm power reports.
-- `guides.html` – shares electricity safety tips and lets visitors bookmark guides.
-- `admin.html` – shows demo statistics, verifies or removes reports and publishes advisories.
+---
 
-## Supporting files
+## Why This Project Matters
 
-- `css/style.css` – styles the pages using one shared stylesheet.
-- `js/main.js` – handles the forms, browser storage, reports, bookmarks and admin actions.
-- `images/logo.svg` – the GridWatch GH logo. It is the only image used on the web pages.
+Electricity disruptions affect daily routines, work, and backup power planning. GridWatch GH solves three practical problems:
 
-## Open the project
+- **Faster local visibility:** Residents can post `Outage`, `Low Voltage`, or `Restored` reports and tap **Confirm** so neighbours know an issue is real, not a single-house trip.
+- **Actionable context:** The dashboard combines area counts, simple duration estimates parsed from report notes, and backup runtime ranges (`Solar`, `Inverter`, `Power Bank`, `None`).
+- **Trusted communication:** Moderators can verify reports, remove bad entries, and publish clear advisories without mixing them into casual feeds.
 
-1. Extract the ZIP file.
-2. Open the `GridWatch-GH` folder in Visual Studio Code.
-3. Open `index.html` with Live Server.
-4. Create a demo account and try the pages.
+---
 
-## Important
+## How It Works (Frontend + Backend)
 
-This is a frontend demonstration. It stores information in the browser using `localStorage`. It is not secure authentication and does not connect to Node.js or PostgreSQL yet.
+The app uses a **client-server architecture**—two separate layers that talk over the web using JSON:
 
-For the final system, connect the forms to your backend API, store data in PostgreSQL, hash passwords securely on the server and protect admin routes with server-side role checks.
+- **Frontend (`gridwatch-gh-frontend`):** What people see and click (`index.html`, `auth.html`, `dashboard.html`, `reports.html`, `admin.html`, `style.css`, `main.js`). Built with HTML, CSS, and vanilla JavaScript with no heavy build step, it handles responsive layouts, Ghanaian area selection (with a manual **Other** box), live feed refreshes every 10 seconds, and local caching.
+- **Backend (`gridwatch-gh-backend`):** The server-side REST API (Node.js/Express, typically hosted on Render) that acts as the shared source of truth for user accounts, reports, confirmations, advisories, bookmarks, and admin metrics.
 
-## AI use and reflection
+### End-to-End Flow
 
-AI assistance was used to help scaffold and explain parts of the frontend. The developer should test, edit and understand the code.
+1. A resident submits a report, edits their profile, or bookmarks a tip.
+2. The frontend sends a `fetch` request to the matching `/api/*` endpoint.
+3. The backend checks CORS, parses JSON, validates access/roles, and updates records.
+4. The API returns JSON with a standard HTTP status code, and the frontend safely updates the screen and local storage.
 
-Reflection: Add a short note about one issue you found while testing, how you fixed it and one design choice you made yourself.
+---
+
+## Key Features & Engineering Highlights
+
+- **Role-Based Experience:** Regular users (`user`) land on `dashboard.html`; moderators (`admin`) access `admin.html` for stats, report verification/deletion, and advisory create/edit/delete tools.
+- **Localized Input Handling:** Grouped Ghanaian neighbourhood dropdowns (Greater Accra, Ashanti/Kumasi, and other major cities) with a manual fallback so users in smaller areas aren't blocked.
+- **Resilient UX:** Bookmark toggles update immediately in the UI and `localStorage` while syncing to the API; if a free-tier backend is asleep or unreachable during login, built-in demo accounts (`testuser@example.com` / `password123` and `admin@gridwatch.gh` / `admin123`) allow UI walkthroughs.
+- **Responsive Design System:** Consistent green theme, CSS Grid/Flexbox layouts with a 2-column override for dense forms/metrics so cards never feel cramped, and a `768px` mobile breakpoint.
+- **Defensive Rendering:** Escapes dynamic text before DOM insertion and uses a one-time `sessionStorage` message after logout.
+
+---
+
+## API Overview
+
+| Area | Endpoints | Purpose |
+| :--- | :--- | :--- |
+| **Auth & Profile** | `POST /api/register`, `POST /api/login`, `POST /api/reset-password`, `PUT /api/profile`, `PUT /api/password` | Accounts, sign-in, recovery, and profile updates |
+| **Reports** | `GET /api/reports`, `POST /api/reports`, `POST /api/reports/:id/confirm`, `PATCH /api/reports/:id/verify`, `DELETE /api/reports/:id` | Reporting, filtering, confirmations, and moderation |
+| **Advisories** | `GET /api/advisories`, `POST /api/advisories`, `DELETE /api/advisories/:id` | Official and community notices |
+| **Bookmarks & Stats** | `GET /api/bookmarks`, `POST /api/bookmarks/toggle`, `GET /api/stats` | Saved tips and admin totals |
+
+---
+
+## Project Structure
+
+```text
+gridwatch-gh-frontend/          gridwatch-gh-backend/
+├── index.html                  ├── server.js
+├── auth.html                   ├── package.json
+├── dashboard.html              ├── package-lock.json
+├── reports.html              
+├── admin.html                 
+├── style.css                  
+└── main.js                     
+                      
