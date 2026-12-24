@@ -7,8 +7,8 @@ CSS. It presents sample weather information for Accra, Ghana, alongside
 a seven-day forecast. The project focuses on creating a clean,
 organised, and responsive webpage layout.
 
-> **Note:** This is currently a static layout. The city search form is
-> for presentation only and is not connected to a weather API.
+**Note:** This is currently a static layout. The city search form is
+ for presentation only and is not connected to a weather API.
 
 ## Features
 
