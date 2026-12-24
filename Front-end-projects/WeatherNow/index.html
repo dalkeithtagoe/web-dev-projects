@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fully responsive weather forecasting app">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1> Weather Now</h1>
+<p> Your daily weather companion</p>
+</header>
+  <main>
+    <section class="search-section">
+      <h2>Search for a city</h2>
+<form action="#" method="POST" aria-label="Search for a city's weather">
+<label for="city"><strong>City</strong></label>
+<input name="city" type="text" id="city" placeholder="Add a city name" required>
+<button type="submit">Search</button>
+</form>
+</section>
+
+<section class="current-weather-section" aria-label="Current weather">
+  <h2>Current Weather</h2>
+  <article class="current-weather-card">
+    <h3 class="city-name">Accra, Ghana</h3>
+    <p class="city-temp">29°C</p>
+    <p class="weather-icon">☀️</p>
+    <p class="weather-condition">Sunny</p>
+    <div class="weather-details">
+    <p class="wind-speed"><strong>Wind speed : </strong>12 km/h</p>
+    <p class="humidity"><strong>Humidity :</strong> 65%</p>
+    </div>
+  </article>
+</section>
+<section class="weather-forecast-section" aria-label="7 Day Forecast Section">
+  <h2 class="weather-forecast-title">7 - Day Weather Forecast</h2>
+<div class="forecast-container" aria-label="forecast-container">
+  <article class="forecast-card" aria-label="sunny-weather">
+  <h3>☀️ Monday
+  </h3>
+  <p>High: 31°C</p>
+  <p>Low: 25°C</p>
+</article>
+
+  <article class="forecast-card" aria-label="rainy-weather">
+    <h3>
+ 🌧️Tuesday
+    </h3>
+    <p> High: 28°C</p>
+    <p> Low: 24°C</p>
+
+  </article>
+  <article class="forecast-card" aria-label="cloudy-weather">
+    <h3>☁️Wednesday</h3>
+    <p>High: 29°C</p>
+    <p>Low: 23°C</p>
+
+  </article>
+
+  <article class="forecast-card" aria-label="sunny-weather">
+    <h3>☀️ Thursday</h3>
+    <p>High: 32°C</p>
+    <p>Low: 25°C</p>
+
+  </article>
+  <article class="forecast-card" aria-label="humid-weather">
+    <h3>🌤️Friday
+    </h3>
+    <p>High: 30°C</p>
+    <p>Low: 24°C</p>
+
+  </article>
+
+  <article class="forecast-card" aria-label="rainy-weather">
+    <h3>🌧️ Saturday
+    </h3>
+    <p>High: 27°C</p>
+    <p>Low: 23°C</p>
+
+  </article>
+
+  <article class="forecast-card" aria-label="sunny-weather">
+
+    <h3>☀️ Sunday </h3>
+    <p>High: 33°C</p>
+    <p>Low: 25°C</p>
+
+  </article>
+  </div>
+
+</section>
+  </main>
+
+  <footer>
+&copy; 2026 Weather Now
+  </footer>
+</body>
+</html>
