@@ -71,6 +71,14 @@ A front-end recreation of a YouTube-style video browsing interface using HTML an
 - Designed a video browsing layout.
 - Implemented navigation and sidebar elements.
 - Structured video thumbnails and content details.
+- 
+### 6. WeatherNow – Weather Dashboard
+A responsive weather dashboard layout built using HTML and CSS, displaying current weather information and a seven-day forecast.
+
+- **HTML:** Created a semantic webpage structure with a city search form, current weather section and seven forecast cards.
+- **CSS:** Used Flexbox, CSS variables, reusable classes and media queries to create a clean, responsive layout.
+- **Design:** Displayed sample weather information, including temperature, weather conditions, wind speed, humidity and daily high/low temperatures.
+- Focused on creating a user-friendly interface that can be extended with real-time weather data in the future.
 
 ## 🌱 Currently Learning
 
