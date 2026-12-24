@@ -1,4 +1,4 @@
-# Weather Now -- Weather Dashboard
+# Weather Now 
 
 ## About the Project
 
@@ -23,8 +23,8 @@ organised, and responsive webpage layout.
 
 ## Technologies Used
 
--   HTML5
--   CSS3
+-   HTML
+-   CSS
 
 ## Project Structure
 
@@ -55,7 +55,3 @@ While building this project, I practised:
 3.  Open `index.html` in a web browser.
 
 No installation or build tools are required.
-
-## Author
-
-**Dalkeith Sean Tagoe**
